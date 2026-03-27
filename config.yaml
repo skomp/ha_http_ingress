@@ -1,0 +1,18 @@
+name: "Media Browser (Go, Ingress)"
+slug: "media_http_ingress"
+version: "0.2.0"
+init: false
+
+arch: [amd64, aarch64, armv7, armhf, i386]
+
+ingress: true
+ingress_port: 8099
+ports: {}
+
+map:
+  - media:ro
+
+panel_icon: mdi:folder-multiple-image
+panel_title: Media
+panel_admin: false
+
